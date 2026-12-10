@@ -16,6 +16,8 @@ grep -vE '^\s*(#|$)' "$C/skills.txt" | while read -r line; do
   grep -qxF "$line" "$done_list" && continue
   if npx -y skills add $line -g -y >/dev/null 2>&1 </dev/null; then echo "$line" >> "$done_list"; fi
 done
+if ! command -v agent-browser >/dev/null 2>&1; then npm install -g agent-browser >/dev/null 2>&1 || true; fi
+grep -q AGENT_BROWSER_EXECUTABLE_PATH /root/.bashrc 2>/dev/null || echo 'export AGENT_BROWSER_EXECUTABLE_PATH=$(ls -d /opt/pw-browsers/chromium-*/chrome-linux*/chrome 2>/dev/null | head -1)' >> /root/.bashrc
 if ! command -v codex >/dev/null 2>&1; then npm install -g @openai/codex >/dev/null 2>&1 || true; fi
 if ! grep -q codex-plugin-cc /root/.claude/settings.json 2>/dev/null; then
   claude plugin marketplace add openai/codex-plugin-cc >/dev/null 2>&1 || true
