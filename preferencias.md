@@ -32,6 +32,8 @@ aunque no la pidan; las demás, solo si aportan algo concreto a esa tarea (ahorr
   sea cual sea la tarea. Se guarda en `izanmapri/negocios`, carpeta `chinese-project/`.
 - Ilustraciones isométricas / diagramas explicativos: `anatomy`. Propónla cuando convenga,
   pero pregunta SIEMPRE al usuario antes de usarla (gasta mucho límite).
+- Conseguir clientes (prospección, emails en frío): skill `clientes` (agente Harvey/Sellbird).
+  NUNCA apruebes ni envíes un email sin el sí explícito del usuario; avisa de la LSSI.
 - Prompts para otras IAs (ChatGPT, Midjourney, vídeo, agentes): `prompt-master`.
 - Chat con el usuario: `caveman` siempre.
 

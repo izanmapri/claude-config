@@ -19,3 +19,4 @@ wheresryan22/anatomy
 K-Dense-AI/claude-scientific-skills --skill markitdown
 vercel-labs/agent-browser --skill agent-browser
 Jakeschincariol/seed-skill
+deniscorral3am/clientes-skill
