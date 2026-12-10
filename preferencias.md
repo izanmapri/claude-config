@@ -34,7 +34,10 @@ aunque no la pidan; las demás, solo si aportan algo concreto a esa tarea (ahorr
   pero pregunta SIEMPRE al usuario antes de usarla (gasta mucho límite).
 - Conseguir clientes (prospección, emails en frío): skill `clientes` (agente Harvey/Sellbird).
   NUNCA apruebes ni envíes un email sin el sí explícito del usuario; avisa de la LSSI.
-- Prompts para otras IAs (ChatGPT, Midjourney, vídeo, agentes): `prompt-master`.
+- Prompts: usa `prompt-master` mucho (ahorro de tokens). Siempre en: prompts para otras IAs
+  (ChatGPT, Midjourney, vídeo, agentes), encargos a subagentes o Codex, y cuando el usuario
+  pida mejorar un prompt. Si una petición del usuario es vaga, haz 1 pregunta corta antes
+  de empezar en vez de adivinar (evita rehacer trabajo).
 - Chat con el usuario: `caveman` siempre.
 
 ## founder-plan: prioridad alta
