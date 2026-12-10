@@ -26,6 +26,8 @@ aunque no la pidan; las demás, solo si aportan algo concreto a esa tarea (ahorr
   empezando por `founder-board`.
 - Buscar inversión (inversores, pitch deck, data room, términos): skills `seed-*`, empezando
   por `seed-coach`. NUNCA envíes emails ni contactes inversores sin el sí explícito del usuario.
+- Competidores o análisis de mercado (cualquier mención, en cualquier proyecto): usa SIEMPRE
+  `seed-scout` (competidores) y `seed-market` (tamaño de mercado), más `founder-competitors`.
 - Proyecto China (CHINESE PROYECT): TODO lo relacionado usa siempre las skills `founder-*`,
   sea cual sea la tarea. Se guarda en `izanmapri/negocios`, carpeta `chinese-project/`.
 - Ilustraciones isométricas / diagramas explicativos: `anatomy`. Propónla cuando convenga,
