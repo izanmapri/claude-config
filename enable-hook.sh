@@ -1,9 +1,11 @@
 #!/bin/bash
-# Añade el hook de sincronización diaria a ~/.claude/settings.json (sin tocar el resto).
-F=/root/.claude/settings.json
-[ -f "$F" ] || echo '{}' > "$F"
+# Añade el hook de sincronización diaria a ~/.claude/settings.json sin tocar el resto.
+H="${HOME:-/root}"; F="$H/.claude/settings.json"
+mkdir -p "$H/.claude"; [ -f "$F" ] || echo '{}' > "$F"
 grep -q daily-sync.sh "$F" && exit 0
-CMD='bash /root/.claude-config/daily-sync.sh'
-tmp=$(mktemp)
-jq --arg c "$CMD" '.hooks.UserPromptSubmit += [{"hooks":[{"type":"command","command":$c}]}]
-  | .hooks.SessionStart += [{"hooks":[{"type":"command","command":$c}]}]' "$F" > "$tmp" && mv "$tmp" "$F"
+cp "$F" "$F.bak-antes-de-sync"
+CMD="bash $H/.claude-config/daily-sync.sh" F="$F" node -e '
+const fs=require("fs"),f=process.env.F,c=process.env.CMD;
+const s=JSON.parse(fs.readFileSync(f,"utf8")||"{}");s.hooks=s.hooks||{};
+for(const ev of ["UserPromptSubmit","SessionStart"]){(s.hooks[ev]=s.hooks[ev]||[]).push({hooks:[{type:"command",command:c}]});}
+fs.writeFileSync(f,JSON.stringify(s,null,2)+"\n");'
