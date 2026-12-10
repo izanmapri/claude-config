@@ -16,3 +16,4 @@ coreyhaines31/marketingskills
 nidhinjs/prompt-master
 Jakeschincariol/founder-skill
 wheresryan22/anatomy
+K-Dense-AI/claude-scientific-skills --skill markitdown
