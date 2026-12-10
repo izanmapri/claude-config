@@ -1,0 +1,18 @@
+# Una línea por repo de skills (argumentos de `npx skills add`).
+# Para añadir una skill nueva: añade una línea aquí y haz push. Los chats la instalan en su próxima sincronización diaria.
+JuliusBrussee/caveman
+vercel-labs/skills --skill find-skills
+remotion-dev/skills
+blader/humanizer
+anthropics/skills --skill frontend-design --skill theme-factory
+vercel-labs/agent-skills --skill web-design-guidelines
+pbakaus/impeccable
+nextlevelbuilder/ui-ux-pro-max-skill
+danium/practicaltypography
+iart-ai/kinetic-typography-skills
+emilkowalski/skills
+Leonxlnx/taste-skill
+coreyhaines31/marketingskills
+nidhinjs/prompt-master
+Jakeschincariol/founder-skill
+wheresryan22/anatomy

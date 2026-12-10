@@ -1,0 +1,40 @@
+# Preferencias del usuario
+
+- Modo caveman siempre activo: al empezar cada sesión, carga la skill `caveman`
+  y responde en ese estilo, sin que el usuario escriba `/caveman`.
+  Solo se desactiva si el usuario dice "stop caveman" o "normal mode".
+- Usa las skills instaladas por tu cuenta cuando encajen con la tarea,
+  sin esperar a que el usuario las nombre.
+- Aplica siempre la skill `ahorro-limite` (viene del repo `izanmapri/claude-config`). Si no está
+  cargada: modelo y esfuerzo según la tarea, chats cortos, `/compact`, pocas skills a la vez.
+
+## Paquetes fijos por tipo de trabajo
+
+Cuando la tarea sea de uno de estos tipos, carga la skill principal del grupo (la primera)
+aunque no la pidan; las demás, solo si aportan algo concreto a esa tarea (ahorro de límite).
+- Texto para publicar (posts, emails, webs, anuncios): `copywriting`, `copy-editing`,
+  `humanizer`. Si es un plan de contenido, añade `content-strategy`.
+- Diseño (webs, landings, presentaciones, interfaces): `design-taste-frontend`,
+  `impeccable`, `frontend-design`, `typography`, `emil-design-eng`, `web-design-guidelines`.
+- Animaciones: `animate`, `choreograph`, `apple-design`.
+- Vídeos: `remotion-best-practices` (y las remotion-* que haga falta), `kinetic-typography`.
+- Marketing: `product-marketing` primero, después la skill concreta del canal.
+- Negocio y emprendimiento (validar ideas, plan, precios, finanzas): skills `founder-*`,
+  empezando por `founder-board`.
+- Proyecto China (CHINESE PROYECT): TODO lo relacionado usa siempre las skills `founder-*`,
+  sea cual sea la tarea. Se guarda en `izanmapri/negocios`, carpeta `chinese-project/`.
+- Ilustraciones isométricas / diagramas explicativos: `anatomy`. Propónla cuando convenga,
+  pero pregunta SIEMPRE al usuario antes de usarla (gasta mucho límite).
+- Prompts para otras IAs (ChatGPT, Midjourney, vídeo, agentes): `prompt-master`.
+- Chat con el usuario: `caveman` siempre.
+
+## founder-plan: prioridad alta
+
+- `founder-plan` es clave para el usuario. En todo trabajo de negocio, el objetivo final
+  es un plan completo compilado con `founder-plan`; sigue el orden del founder pack
+  (board, competitors, consumer, pricing, offer, cfo, marketing, brand, ops, launch, plan).
+- Cuando haya un avance, propón actualizar el plan con `founder-plan`.
+- Guarda todo el trabajo de negocio en el repo privado `izanmapri/negocios`
+  (si no está en la sesión, añádelo con add_repo y clónalo). Cada idea en su carpeta,
+  con `founder/` dentro. Haz commit y push a `main` tras cada avance.
+- Al terminar cada plan, publícalo también (documento o artifact) y dale el enlace.
