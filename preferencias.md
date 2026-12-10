@@ -8,6 +8,9 @@
 - Aplica siempre la skill `ahorro-limite` (viene del repo `izanmapri/claude-config`). Si no está
   cargada: modelo y esfuerzo según la tarea, chats cortos, `/compact`, pocas skills a la vez.
 
+- Al instalar una skill nueva, añádela también a `skills.txt` del repo `izanmapri/claude-config`
+  (añade el repo con add_repo si no está) y haz push: así todos los chats la reciben al día siguiente.
+
 ## Paquetes fijos por tipo de trabajo
 
 Cuando la tarea sea de uno de estos tipos, carga la skill principal del grupo (la primera)
