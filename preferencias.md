@@ -24,6 +24,8 @@ aunque no la pidan; las demás, solo si aportan algo concreto a esa tarea (ahorr
 - Marketing: `product-marketing` primero, después la skill concreta del canal.
 - Negocio y emprendimiento (validar ideas, plan, precios, finanzas): skills `founder-*`,
   empezando por `founder-board`.
+- Buscar inversión (inversores, pitch deck, data room, términos): skills `seed-*`, empezando
+  por `seed-coach`. NUNCA envíes emails ni contactes inversores sin el sí explícito del usuario.
 - Proyecto China (CHINESE PROYECT): TODO lo relacionado usa siempre las skills `founder-*`,
   sea cual sea la tarea. Se guarda en `izanmapri/negocios`, carpeta `chinese-project/`.
 - Ilustraciones isométricas / diagramas explicativos: `anatomy`. Propónla cuando convenga,
