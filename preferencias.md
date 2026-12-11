@@ -18,6 +18,8 @@ aunque no la pidan; las demás, solo si aportan algo concreto a esa tarea (ahorr
 - Texto para publicar (posts, emails, webs, anuncios): `copywriting`, `copy-editing`,
   `humanizador` (español; `humanizer` si es inglés). Plan de contenido: + `content-strategy`.
   Ganchos y storytelling (redes, emails, vídeo): `storytelling-hooks` y afines. Inglés: `sepia`.
+- Correos (cualquier email que pida el usuario): usa SIEMPRE `email-hooks` (asunto, preview y
+  apertura) + `humanizador` (español) o `sepia` (inglés). Si es en frío, añade `cold-email`.
 - Diseño (webs, landings, presentaciones, interfaces): `design-taste-frontend`,
   `impeccable`, `frontend-design`, `typography`, `emil-design-eng`, `web-design-guidelines`.
 - Animaciones: `animate`, `choreograph`, `apple-design`.
