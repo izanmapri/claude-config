@@ -20,3 +20,6 @@ K-Dense-AI/claude-scientific-skills --skill markitdown
 vercel-labs/agent-browser --skill agent-browser
 Jakeschincariol/seed-skill
 deniscorral3am/clientes-skill
+madebydiego/humanizador
+Nanako0129/sepia
+yaxeen/storytelling-skills

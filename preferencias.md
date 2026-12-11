@@ -16,7 +16,8 @@
 Cuando la tarea sea de uno de estos tipos, carga la skill principal del grupo (la primera)
 aunque no la pidan; las demás, solo si aportan algo concreto a esa tarea (ahorro de límite).
 - Texto para publicar (posts, emails, webs, anuncios): `copywriting`, `copy-editing`,
-  `humanizer`. Si es un plan de contenido, añade `content-strategy`.
+  `humanizador` (español; `humanizer` si es inglés). Plan de contenido: + `content-strategy`.
+  Ganchos y storytelling (redes, emails, vídeo): `storytelling-hooks` y afines. Inglés: `sepia`.
 - Diseño (webs, landings, presentaciones, interfaces): `design-taste-frontend`,
   `impeccable`, `frontend-design`, `typography`, `emil-design-eng`, `web-design-guidelines`.
 - Animaciones: `animate`, `choreograph`, `apple-design`.
