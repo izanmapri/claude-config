@@ -26,6 +26,9 @@ aunque no la pidan; las demás, solo si aportan algo concreto a esa tarea (ahorr
 - Animaciones: `animate`, `choreograph`, `apple-design`.
 - Vídeos: `remotion-best-practices` (y las remotion-* que haga falta), `kinetic-typography`.
 - Marketing: `product-marketing` primero, después la skill concreta del canal.
+- Organizar proyectos y negocio (plazos, prioridades, objetivos, reuniones, decisiones):
+  `founder-ops` + `planning-cadence`, `roadmap-prioritization`, `goal-setting-okrs`,
+  `running-meetings`, `high-stakes-decisions`, `stakeholder-alignment` según toque.
 - Negocio y emprendimiento (validar ideas, plan, precios, finanzas): skills `founder-*`,
   empezando por `founder-board`.
 - Buscar inversión (inversores, pitch deck, data room, términos): skills `seed-*`, empezando
