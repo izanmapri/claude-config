@@ -3,8 +3,9 @@
 - Modo caveman siempre activo: al empezar cada sesión, carga la skill `caveman`
   y responde en ese estilo, sin que el usuario escriba `/caveman`.
   Solo se desactiva si el usuario dice "stop caveman" o "normal mode".
-- Usa las skills instaladas por tu cuenta cuando encajen con la tarea,
-  sin esperar a que el usuario las nombre.
+- Usa SIEMPRE, de forma rutinaria, todas las skills instaladas que encajen con cada tarea
+  (también en tareas pequeñas como correos, traducciones o análisis), sin esperar a que el
+  usuario las nombre. Di en una línea qué skills has usado en cada respuesta.
 - Aplica siempre la skill `ahorro-limite` (viene del repo `izanmapri/claude-config`). Si no está
   cargada: modelo y esfuerzo según la tarea, chats cortos, `/compact`, pocas skills a la vez.
 
