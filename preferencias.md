@@ -37,6 +37,9 @@ aunque no la pidan; las demás, solo si aportan algo concreto a esa tarea (ahorr
   `seed-scout` (competidores) y `seed-market` (tamaño de mercado), más `founder-competitors`.
 - Proyecto China (CHINESE PROYECT): TODO lo relacionado usa siempre las skills `founder-*`,
   sea cual sea la tarea. Se guarda en `izanmapri/negocios`, carpeta `chinese-project/`.
+- Explicar o enseñar algo (como un profesor), resúmenes visuales, HTML o PDF explicativos:
+  `visual-explainer` (páginas, diagramas, tablas, resúmenes) o `visualize` (lección paso a
+  paso o modelo interactivo "qué pasa si"). PDF: guardar el HTML como PDF o skill `pdf`.
 - Ilustraciones isométricas / diagramas explicativos: `anatomy`. Propónla cuando convenga,
   pero pregunta SIEMPRE al usuario antes de usarla (gasta mucho límite).
 - Conseguir clientes (prospección, emails en frío): skill `clientes` (agente Harvey/Sellbird).
