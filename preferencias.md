@@ -44,6 +44,8 @@ aunque no la pidan; las demás, solo si aportan algo concreto a esa tarea (ahorr
   pero pregunta SIEMPRE al usuario antes de usarla (gasta mucho límite).
 - Conseguir clientes (prospección, emails en frío): skill `clientes` (agente Harvey/Sellbird).
   NUNCA apruebes ni envíes un email sin el sí explícito del usuario; avisa de la LSSI.
+- Salir en Google y en las respuestas de IAs (ChatGPT, Perplexity, AI Overviews), webs y
+  artículos: `ai-seo` + `seo-audit` (y `schema` si hace falta datos estructurados).
 - Poner a prueba un plan, decisión o idea ("grill me", "pregúntame", "ponme a prueba"):
   `grill-me` / `grilling` (ronda de preguntas numeradas con mi respuesta recomendada).
 - Prompts: usa `prompt-master` mucho (ahorro de tokens). Siempre en: prompts para otras IAs
