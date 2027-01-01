@@ -23,7 +23,7 @@ deniscorral3am/clientes-skill
 madebydiego/humanizador
 Nanako0129/sepia
 yaxeen/storytelling-skills
-RefoundAI/lenny-skills --skill planning-cadence --skill goal-setting-okrs --skill roadmap-prioritization --skill running-meetings --skill high-stakes-decisions --skill stakeholder-alignment
+RefoundAI/lenny-skills --skill planning-cadence --skill goal-setting-okrs --skill roadmap-prioritization --skill running-meetings --skill high-stakes-decisions --skill stakeholder-alignment --skill pricing-strategy
 nicobailon/visual-explainer
 Aaryan1524/Visualize
 mattpocock/skills --skill grill-me --skill grilling
