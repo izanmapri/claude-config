@@ -27,3 +27,4 @@ RefoundAI/lenny-skills --skill planning-cadence --skill goal-setting-okrs --skil
 nicobailon/visual-explainer
 Aaryan1524/Visualize
 mattpocock/skills --skill grill-me --skill grilling
+browser-use/video-use

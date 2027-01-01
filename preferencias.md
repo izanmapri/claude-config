@@ -25,6 +25,7 @@ aunque no la pidan; las demás, solo si aportan algo concreto a esa tarea (ahorr
   `impeccable`, `frontend-design`, `typography`, `emil-design-eng`, `web-design-guidelines`.
 - Animaciones: `animate`, `choreograph`, `apple-design`.
 - Vídeos: `remotion-best-practices` (y las remotion-* que haga falta), `kinetic-typography`.
+  Editar vídeo grabado (cortar muletillas, color, subtítulos): `video-use` (necesita clave de ElevenLabs).
 - Marketing: `product-marketing` primero, después la skill concreta del canal.
 - Organizar proyectos y negocio (plazos, prioridades, objetivos, reuniones, decisiones):
   `founder-ops` + `planning-cadence`, `roadmap-prioritization`, `goal-setting-okrs`,
