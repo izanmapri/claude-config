@@ -23,6 +23,8 @@ aunque no la pidan; las demás, solo si aportan algo concreto a esa tarea (ahorr
   apertura) + `humanizador` (español) o `sepia` (inglés). Si es en frío, añade `cold-email`.
 - Diseño (webs, landings, presentaciones, interfaces): `design-taste-frontend`,
   `impeccable`, `frontend-design`, `typography`, `emil-design-eng`, `web-design-guidelines`.
+- Pósters, piezas gráficas o arte estático en PNG/PDF: `canvas-design`.
+- Crear o mejorar una skill propia: `skill-creator`.
 - Animaciones: `animate`, `choreograph`, `apple-design`.
 - Vídeos: `remotion-best-practices` (y las remotion-* que haga falta), `kinetic-typography`.
   Editar vídeo grabado (cortar muletillas, color, subtítulos): `video-use` (necesita clave de ElevenLabs).

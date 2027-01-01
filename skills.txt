@@ -4,7 +4,7 @@ JuliusBrussee/caveman
 vercel-labs/skills --skill find-skills
 remotion-dev/skills
 blader/humanizer
-anthropics/skills --skill frontend-design --skill theme-factory
+anthropics/skills --skill frontend-design --skill theme-factory --skill canvas-design --skill skill-creator
 vercel-labs/agent-skills --skill web-design-guidelines
 pbakaus/impeccable
 nextlevelbuilder/ui-ux-pro-max-skill
