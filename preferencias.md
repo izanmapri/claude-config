@@ -49,6 +49,8 @@ aunque no la pidan; las demás, solo si aportan algo concreto a esa tarea (ahorr
   NUNCA apruebes ni envíes un email sin el sí explícito del usuario; avisa de la LSSI.
 - Salir en Google y en las respuestas de IAs (ChatGPT, Perplexity, AI Overviews), webs y
   artículos: `ai-seo` + `seo-audit` (y `schema` si hace falta datos estructurados).
+- Decisión difícil de deshacer ("convoca el consejo", "dame el contra"): `consejo`.
+  Revisar un documento, propuesta o presentación antes de enseñarla: `consejo-revision`.
 - Poner a prueba un plan, decisión o idea ("grill me", "pregúntame", "ponme a prueba"):
   `grill-me` / `grilling` (ronda de preguntas numeradas con mi respuesta recomendada).
 - Prompts: usa `prompt-master` mucho (ahorro de tokens). Siempre en: prompts para otras IAs

@@ -28,3 +28,4 @@ nicobailon/visual-explainer
 Aaryan1524/Visualize
 mattpocock/skills --skill grill-me --skill grilling
 browser-use/video-use
+Jsua3/consejo-skill
