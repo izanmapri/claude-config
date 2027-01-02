@@ -32,3 +32,6 @@ if ! grep -q codex-plugin-cc "$H/.claude/settings.json" 2>/dev/null; then
   claude plugin install codex@openai-codex >/dev/null 2>&1 || true
 fi
 date +%F > "$H/.claude/.sync/last-sync"
+
+# Hooks (sincronización y recordatorio de skills); idempotente.
+bash "$C/enable-hook.sh" || true
