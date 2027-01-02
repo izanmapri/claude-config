@@ -24,6 +24,7 @@ aunque no la pidan; las demás, solo si aportan algo concreto a esa tarea (ahorr
 - Diseño (webs, landings, presentaciones, interfaces): `design-taste-frontend`,
   `impeccable`, `frontend-design`, `typography`, `emil-design-eng`, `web-design-guidelines`.
   Antes de diseñar un componente o flujo nuevo: `ui-research` (cómo lo hacen las mejores apps).
+  Si algo salta o se mueve al cargar (fuentes, imágenes, datos): `fix-layout-shift`.
 - Pósters, piezas gráficas o arte estático en PNG/PDF: `canvas-design`.
 - Crear o mejorar una skill propia: `skill-creator`.
 - Animaciones: `emil-design-eng` (crear), `choreograph` (varios elementos), `apple-design`,
