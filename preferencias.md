@@ -25,7 +25,8 @@ aunque no la pidan; las demás, solo si aportan algo concreto a esa tarea (ahorr
   `impeccable`, `frontend-design`, `typography`, `emil-design-eng`, `web-design-guidelines`.
 - Pósters, piezas gráficas o arte estático en PNG/PDF: `canvas-design`.
 - Crear o mejorar una skill propia: `skill-creator`.
-- Animaciones: `animate`, `choreograph`, `apple-design`.
+- Animaciones: `emil-design-eng` (crear), `choreograph` (varios elementos), `apple-design`,
+  `improve-animations` (revisar o arreglar).
 - Vídeos: `remotion-best-practices` (y las remotion-* que haga falta), `kinetic-typography`.
   Editar vídeo grabado (cortar muletillas, color, subtítulos): `video-use` (necesita clave de ElevenLabs).
 - Marketing: `product-marketing` primero, después la skill concreta del canal.
