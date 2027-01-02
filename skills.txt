@@ -29,3 +29,5 @@ Aaryan1524/Visualize
 mattpocock/skills --skill grill-me --skill grilling
 browser-use/video-use
 Jsua3/consejo-skill
+nexscope-ai/eCommerce-Skills --skill dropshipping-product-research --skill profit-margin-calculator-shopify --skill profit-margin-calculator-amazon --skill competitive-pricing-strategy --skill dynamic-pricing-ecommerce --skill shopify-dropshipping --skill product-description-generator --skill cross-border-ecommerce
+Shopify/Shopify-AI-Toolkit --skill shopify

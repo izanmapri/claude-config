@@ -32,6 +32,10 @@ aunque no la pidan; las demás, solo si aportan algo concreto a esa tarea (ahorr
 - Vídeos: `remotion-best-practices` (y las remotion-* que haga falta), `kinetic-typography`.
   Editar vídeo grabado (cortar muletillas, color, subtítulos): `video-use` (necesita clave de ElevenLabs).
 - Marketing: `product-marketing` primero, después la skill concreta del canal.
+- E-commerce y reventa (tienda online, dropshipping, qué producto vender, márgenes, precios,
+  fichas, importar): `dropshipping-product-research`, `profit-margin-calculator-shopify`/`-amazon`,
+  `competitive-pricing-strategy`, `product-description-generator`, `cross-border-ecommerce`;
+  tiendas Shopify: `shopify` y el conector de Shopify.
 - Organizar proyectos y negocio (plazos, prioridades, objetivos, reuniones, decisiones):
   `founder-ops` + `planning-cadence`, `roadmap-prioritization`, `goal-setting-okrs`,
   `running-meetings`, `high-stakes-decisions`, `stakeholder-alignment` según toque.
